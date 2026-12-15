@@ -22,8 +22,8 @@ repositories {
 }
 
 dependencies {
-    kapt("com.velocitypowered:velocity-api:3.4.0-SNAPSHOT")
-    compileOnly("com.velocitypowered:velocity-api:3.4.0-SNAPSHOT")
+    kapt("com.velocitypowered:velocity-api:4.4.0")
+    compileOnly("com.velocitypowered:velocity-api:4.4.0")
     implementation("io.fabric8:kubernetes-client:7.4.0")
     implementation("io.fabric8:kubernetes-httpclient-okhttp:7.4.0")
     implementation("com.github.fkorotkov:k8s-kotlin-dsl:3.5.0")
@@ -34,7 +34,7 @@ dependencies {
 
 tasks.withType<KotlinCompile>().configureEach {
     compilerOptions {
-        jvmTarget = JvmTarget.JVM_21
+        jvmTarget = JvmTarget.JVM_25
     }
 }
 
