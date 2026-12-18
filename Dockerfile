@@ -8,7 +8,7 @@ WORKDIR /app
 COPY --chown=1000 --link docker /app
 
 # Download Velocity
-ADD --chown=1000 --checksum=sha256:4a0961a649e969fb900b34402d4433dc8dc6e76b17f3b0b8e6c6f984e421c7ea --link https://fill-data.papermc.io/v1/objects/4a0961a649e969fb900b34402d4433dc8dc6e76b17f3b0b8e6c6f984e421c7ea/velocity-4.4.0-1.jar /app/velocity.jar
+ADD --chown=1000 --checksum=sha256:b42e65870c967e066c4ec464fcebfa115658facb676e0cce6077116b094e0b78 --link https://fill-data.papermc.io/v1/objects/b42e65870c967e066c4ec464fcebfa115658facb676e0cce6077116b094e0b78/velocity-4.4.1-1.jar /app/velocity.jar
 
 # Run Server
 EXPOSE 25565

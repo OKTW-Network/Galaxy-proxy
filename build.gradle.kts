@@ -22,8 +22,8 @@ repositories {
 }
 
 dependencies {
-    kapt("com.velocitypowered:velocity-api:4.4.0")
-    compileOnly("com.velocitypowered:velocity-api:4.4.0")
+    kapt("com.velocitypowered:velocity-api:4.4.1")
+    compileOnly("com.velocitypowered:velocity-api:4.4.1")
     implementation("io.fabric8:kubernetes-client:7.4.0")
     implementation("io.fabric8:kubernetes-httpclient-okhttp:7.4.0")
     implementation("com.github.fkorotkov:k8s-kotlin-dsl:3.5.0")
